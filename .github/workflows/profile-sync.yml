@@ -1,6 +1,9 @@
 name: Sync GitHub Profile (Snake + Quartz Posts)
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '0 0 * * *' # Daily at 00:00 UTC
   workflow_dispatch:
@@ -10,6 +13,7 @@ permissions:
 
 jobs:
   generate-snake:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Generate Contribution Snake
@@ -29,6 +33,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   sync-quartz-posts:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repo
