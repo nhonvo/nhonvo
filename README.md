@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/🌐_Web_Portfolio-nhonvo.github.io-6366f1?style=for-the-badge" alt="Web Portfolio">
   </a>
   <a href="https://nhonvo.github.io/cv.html">
-    <img src="https://img.shields.io/badge/📄_LaTeX_CV-Viewer_%26_Download-10b981?style=for-the-badge" alt="LaTeX CV">
+    <img src="https://img.shields.io/badge/📄_Official_CV-Viewer_%26_Download-10b981?style=for-the-badge" alt="Official CV">
   </a>
   <a href="https://learning-three-flax.vercel.app/">
     <img src="https://img.shields.io/badge/🧠_Knowledge_Garden-GraphMind-06b6d4?style=for-the-badge" alt="Knowledge Hub">
@@ -22,7 +22,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/DHANOLA/DHANOLA/raw/output/github-contribution-grid-snake.svg" alt="Contribution Snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhonvo/nhonvo/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nhonvo/nhonvo/output/github-snake.svg" />
+    <img alt="Nhon Vo GitHub Contribution Snake" src="https://raw.githubusercontent.com/nhonvo/nhonvo/output/github-snake.svg" />
+  </picture>
 </p>
 
 </div>
@@ -34,9 +38,9 @@
 Backend Software Engineer with experience architecting high-throughput microservices, event-driven backends, and AI agentic automation. Passionate about Clean Architecture, AWS cloud resilience, and leveraging LLMs to optimize developer velocity.
 
 - 📍 **Location**: Ho Chi Minh City, Vietnam 🇻🇳
-- 💼 **Primary Focus**: .NET 8 / C#, AWS Architecture, Distributed Caching (Redis), Message Queues (RabbitMQ/SQS), PostgreSQL.
+- 💼 **Primary Focus**: .NET 8 / 10 / C#, AWS Architecture, Distributed Caching (Redis / Valkey), Message Queues (SNS / SQS), PostgreSQL (`pgvector`).
 - 🌐 **Web Portfolio**: [nhonvo.github.io](https://nhonvo.github.io/)
-- 📄 **Official LaTeX CV**: [nhonvo.github.io/cv.html](https://nhonvo.github.io/cv.html) *(Executive 1-Page & Master LaTeX versions)*
+- 📄 **Official CV**: [nhonvo.github.io/cv.html](https://nhonvo.github.io/cv.html) *(Automated RenderCV — Executive 1-Page & Master versions)*
 - 🧠 **Engineering Knowledge Hub & Digital Garden**: [learning-three-flax.vercel.app](https://learning-three-flax.vercel.app/) *(powered by Quartz)*
 - 📺 **Tech Channel**: [youtube.com/@nhonvo-dev](https://www.youtube.com/@nhonvo-dev)
 
@@ -46,11 +50,19 @@ Backend Software Engineer with experience architecting high-throughput microserv
 
 | Project | Tech Stack | Highlights | Links |
 |---|---|---|:---:|
-| **[finance-dashboard](https://github.com/nhonvo/finance-dashboard)** | Next.js, Node.js, Tailwind CSS, Render | Premium forensic finance analytics platform with automated transaction triage, anomaly detection, and cash-flow forecasting. | [Live Demo ↗](https://finance-dashboard-app-09cl.onrender.com) • [Repo ↗](https://github.com/nhonvo/finance-dashboard) |
-| **[clean-architecture-net-8.0](https://github.com/nhonvo/clean-architecture-net-8.0)** | .NET 8.0, EF Core, CQRS, MediatR, Docker | Production-ready Clean Architecture enterprise Web API template with JWT authentication, validation pipelines, and repository patterns. | [Repo ↗](https://github.com/nhonvo/clean-architecture-net-8.0) |
+| **Finance Command Center** | React 19, .NET 9, Node.js, Tailwind CSS, Gemini AI | Forensic personal finance analytics platform with automated transaction triage, anomaly detection, and cash-flow forecasting. | [Live Demo ↗](https://finance-dashboard-app-09cl.onrender.com) • *Private Repo* |
+| **[clean-architecture-net-8.0](https://github.com/nhonvo/clean-architecture-net-8.0)** | .NET 8.0, EF Core, CQRS, MediatR, Docker, k6 | Production-ready Clean Architecture enterprise Web API CLI template (**100+ stars**) with JWT auth, validation pipelines, and k6 load tests. | [Repo ↗](https://github.com/nhonvo/clean-architecture-net-8.0) |
 | **[quartz-mastery-portal](https://github.com/nhonvo/quartz-mastery-portal)** | Quartz, Obsidian, Vercel, Markdown | Unified Software Engineering & Cloud Mastery Portal (GraphMind) serving as a networked technical knowledge garden. | [Live Portal ↗](https://learning-three-flax.vercel.app/) • [Repo ↗](https://github.com/nhonvo/quartz-mastery-portal) |
-| **[InventoryManagementSystem](https://github.com/nhonvo/InventoryManagementSystem)** | C#, .NET, PostgreSQL, Market Data APIs | Personal investment & stock portfolio tracking engine with USA market feeds and dividend analytics. | [Repo ↗](https://github.com/nhonvo/InventoryManagementSystem) |
-| **[BinhDinhFood](https://github.com/nhonvo/BinhDinhFood)** | ASP.NET Core, React, SQL Server | Full-stack e-commerce marketplace specializing in regional Vietnamese cuisine and specialty products. | [Repo ↗](https://github.com/nhonvo/BinhDinhFood) |
+| **[InventoryManagementSystem](https://github.com/nhonvo/InventoryManagementSystem)** | .NET 10, Next.js 15, AWS SQS, Hangfire, Redis | Event-driven US stock alert & portfolio tracking engine with Redis Cache-Aside (`p95 < 75ms`). | [Live Demo ↗](https://inventory-management-system-ashen-eta.vercel.app) • [Repo ↗](https://github.com/nhonvo/InventoryManagementSystem) |
+| **[BinhDinhFood](https://github.com/nhonvo/BinhDinhFood)** | ASP.NET Core, EF Core, SQL Server | Full-stack e-commerce marketplace specializing in regional Vietnamese cuisine and specialty products. | [Repo ↗](https://github.com/nhonvo/BinhDinhFood) |
+
+---
+
+## 🧠 Latest from GraphMind Knowledge Garden
+
+<!-- BLOG-POST-LIST:START -->
+- Explore engineering deep dives on .NET internals, AWS architecture, and system design at [learning-three-flax.vercel.app](https://learning-three-flax.vercel.app/).
+<!-- BLOG-POST-LIST:END -->
 
 ---
 
@@ -60,12 +72,12 @@ Backend Software Engineer with experience architecting high-throughput microserv
 
 | Domain | Technologies |
 |---|---|
-| **Backend & Languages** | `C#` `.NET 8 / 7` `ASP.NET Core Web API` `Python` `TypeScript` `SQL` |
+| **Backend & Languages** | `C#` `.NET 8 / 10` `ASP.NET Core Web API` `Python` `TypeScript` `SQL` |
 | **Cloud & Infrastructure** | `AWS (ECS, SNS, SQS, DynamoDB, Bedrock, CodeBuild, Lambda)` `Docker` `GitHub Actions` |
-| **Databases & Caching** | `PostgreSQL` `Microsoft SQL Server` `MongoDB` `Redis` `DynamoDB` |
+| **Databases & Caching** | `PostgreSQL` `pgvector` `Microsoft SQL Server` `MongoDB` `Redis / Valkey` `DynamoDB` |
 | **Architecture & Patterns** | `Clean Architecture` `CQRS & MediatR` `Domain-Driven Design (DDD)` `Event-Driven Systems` |
-| **Frontend & Portals** | `Next.js` `React` `Tailwind CSS` `Quartz` |
-| **AI & Automation** | `GitHub Copilot` `Claude Code` `Antigravity` `LangChain / LLM Pipelines` |
+| **Frontend & Portals** | `Astro` `Next.js` `React` `Tailwind CSS` `Quartz` |
+| **AI & Automation** | `GitHub Copilot` `Claude Code` `Antigravity` `MCP Protocol` `RAG / LLM Pipelines` |
 
 </div>
 
@@ -93,5 +105,5 @@ Backend Software Engineer with experience architecting high-throughput microserv
 <br>
 
 <div align="center">
-  <sub>Managed with automated workflows • Last synchronized: October 2026</sub>
+  <sub>Automated via GitHub Actions (Platane/snk + Quartz RSS Sync)</sub>
 </div>
