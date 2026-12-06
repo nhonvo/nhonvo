@@ -61,7 +61,11 @@ Backend Software Engineer with experience architecting high-throughput microserv
 ## 🧠 Latest from GraphMind Knowledge Garden
 
 <!-- BLOG-POST-LIST:START -->
-- Explore engineering deep dives on .NET internals, AWS architecture, and system design at [learning-three-flax.vercel.app](https://learning-three-flax.vercel.app/).
+- [durability](https://learning-three-flax.vercel.app/tags/durability)
+- [fsync](https://learning-three-flax.vercel.app/tags/fsync)
+- [checkpoints](https://learning-three-flax.vercel.app/tags/checkpoints)
+- [metrics](https://learning-three-flax.vercel.app/tags/metrics)
+- [micrometer](https://learning-three-flax.vercel.app/tags/micrometer)
 <!-- BLOG-POST-LIST:END -->
 
 ---
