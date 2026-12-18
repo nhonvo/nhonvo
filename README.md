@@ -61,11 +61,11 @@ Backend Software Engineer with experience architecting high-throughput microserv
 ## 🧠 Latest from GraphMind Knowledge Garden
 
 <!-- BLOG-POST-LIST:START -->
-- [durability](https://learning-three-flax.vercel.app/tags/durability)
-- [fsync](https://learning-three-flax.vercel.app/tags/fsync)
-- [checkpoints](https://learning-three-flax.vercel.app/tags/checkpoints)
-- [metrics](https://learning-three-flax.vercel.app/tags/metrics)
-- [micrometer](https://learning-three-flax.vercel.app/tags/micrometer)
+- [api-design](https://learning-three-flax.vercel.app/tags/api-design)
+- [fastapi](https://learning-three-flax.vercel.app/tags/fastapi)
+- [rate-limiting](https://learning-three-flax.vercel.app/tags/rate-limiting)
+- [etag](https://learning-three-flax.vercel.app/tags/etag)
+- [xss](https://learning-three-flax.vercel.app/tags/xss)
 <!-- BLOG-POST-LIST:END -->
 
 ---
